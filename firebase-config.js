@@ -1,5 +1,5 @@
 
-  const firebaseConfig = {
+export const firebaseConfig  = {
     apiKey: "AIzaSyDCxyTOFyDZyoSMLkbBceUx3tnwJhSysQc",
     authDomain: "itsmine-roleplay.firebaseapp.com",
     projectId: "itsmine-roleplay",
